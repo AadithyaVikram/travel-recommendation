@@ -1,0 +1,16 @@
+{
+  "destinationName" : "coorg",
+  "description" : "The Scotland of India, known for its verdant hills and coffee plantations.",
+  "imageUrl" : "https://th.bing.com/th/id/OIP.KT39GWMq9lI9_VFCh4fL8QHaEa?w=261&h=180&c=7&r=0&o=5&pid=1.7",
+  "rating" : 0,
+  "state" : {
+    "stateId" : 27,
+    "stateName" : "Karnataka",
+    "imageUrl" : "https://th.bing.com/th?id=OIP.Wi4G4tNoANZ8zjvx5B7kFAHaEK&w=270&h=180&c=7&r=0&o=5&pid=1.7",
+    "country" :{
+      "countryId" : 1,
+      "countryName" : "India",
+      "imageUrl" : "https://th.bing.com/th/id/OIP.OGsE70PeIHg8_ZHAWDQYcAHaE8?w=285&h=190&c=7&r=0&o=5&pid=1.7"
+    }
+  }
+}
